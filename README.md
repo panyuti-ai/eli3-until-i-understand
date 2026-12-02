@@ -42,26 +42,26 @@ ELI3 is "even younger than five" — the explanation is allowed to slow down, go
 
 ## Install
 
-`/eli3` is a [Claude Code](https://claude.com/claude-code) skill.
+`/eli3` is a [Claude Code](https://claude.com/claude-code) plugin.
 
-**Use it everywhere (recommended).** Copy the skill into your personal skills folder:
+**In the Claude app:** go to Plugins → Add → Add marketplace, paste `panyuti-ai/eli3-until-i-understand`, sync, then install **eli3**.
 
-```bash
-git clone https://github.com/panyuti-ai/eli3-until-i-understand.git
+**In the Claude Code terminal:**
+
+```
+/plugin install eli3 --marketplace panyuti-ai/eli3-until-i-understand
 ```
 
-```bash
-mkdir -p ~/.claude/skills && cp -r eli3-until-i-understand/.claude/skills/eli3 ~/.claude/skills/
-```
+To update later, sync the marketplace again (or run `/plugin marketplace update eli3-until-i-understand`).
 
-**Use it only inside this repo.** Nothing to install: open Claude Code in this folder and `/eli3` is already there.
-
-To update later, run `git pull` inside the cloned folder and copy it again.
+**Manual install (no plugin):** copy the `skills/eli3` folder into `~/.claude/skills/`.
 
 ## Usage
 
 ```
 /eli3 Docker
 ```
+
+If another plugin also has an `eli3` command, use the full name: `/eli3:eli3 Docker`.
 
 Claude walks you through prerequisites → the problem → where the old way got stuck → the new thing and why it's built that way → what happens with vs without it, using one analogy the whole way. At the end it asks which step didn't click. Point at one, and it re-explains just that step until it does.

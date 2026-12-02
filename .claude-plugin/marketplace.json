@@ -1,0 +1,18 @@
+{
+  "name": "eli3-until-i-understand",
+  "owner": {
+    "name": "panyuti-ai"
+  },
+  "metadata": {
+    "description": "ELI3 until I understand: explanations that go past simple words to the actual logic."
+  },
+  "plugins": [
+    {
+      "name": "eli3",
+      "source": "./",
+      "description": "Explain any topic until the logic actually clicks. Type /eli3 <topic>.",
+      "version": "1.0.0",
+      "category": "learning"
+    }
+  ]
+}

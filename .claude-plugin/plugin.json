@@ -1,0 +1,11 @@
+{
+  "name": "eli3",
+  "version": "1.0.0",
+  "description": "Explain any topic until the logic actually clicks: problem, where the old way got stuck, the new thing and why it's built that way, what happens with vs without it, one analogy all the way through.",
+  "author": {
+    "name": "panyuti-ai"
+  },
+  "homepage": "https://github.com/panyuti-ai/eli3-until-i-understand",
+  "repository": "https://github.com/panyuti-ai/eli3-until-i-understand",
+  "keywords": ["eli3", "eli5", "explain", "learning", "skill"]
+}
