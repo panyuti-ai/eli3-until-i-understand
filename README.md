@@ -34,8 +34,8 @@ ELI3 is "even younger than five" — the explanation is allowed to slow down, go
 
 1. **Problem first.** What pain existed before this thing?
 2. **Where the old way got stuck.** Why couldn't the existing solution handle it?
-3. **Then the new thing.** How does it fix exactly that pain?
-4. **So what?** What can we do now that we couldn't before?
+3. **Then the new thing, and why it's built this way.** How does it fix exactly that pain, and why this design instead of the obvious alternative?
+4. **With vs without.** What actually goes wrong without it? What changes with it? And when don't you need it at all?
 5. **Prerequisites first.** If a concept is needed to understand the next step, explain it *before* that step.
 6. **One analogy, all the way through.** Pick one picture and stick with it.
 7. **Until I understand.** If it still doesn't click, keep going. Don't stop at "done."
@@ -64,4 +64,4 @@ To update later, run `git pull` inside the cloned folder and copy it again.
 /eli3 Docker
 ```
 
-Claude walks you through prerequisites → the problem → where the old way got stuck → the new thing → so what, using one analogy the whole way. At the end it asks which step didn't click. Point at one, and it re-explains just that step until it does.
+Claude walks you through prerequisites → the problem → where the old way got stuck → the new thing and why it's built that way → what happens with vs without it, using one analogy the whole way. At the end it asks which step didn't click. Point at one, and it re-explains just that step until it does.
